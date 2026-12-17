@@ -1,19 +1,27 @@
+
 <div align="center">
 
 # Hi, I'm FinDii! 💜✨
 
-### 📈 Quantitative Finance × 🤖 Machine Learning
+### Quantitative Research × Financial Data Engineering × AI
 
-*Financial intuition meets statistical rigor — with a little curiosity along the way.*
+*Financial intuition. Statistical rigor. Reproducible research.*
 
 **UCLA Anderson MFE '27** · **HEC Paris MIF** · **SJTU Finance** · **CFA Charterholder**
 
+**Fink Center Quant Finance Fellow | UCLA Anderson**
+
 [![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
+[![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white)](https://www.snowflake.com/)
+[![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logoColor=white)](#-my-toolkit)
+[![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)](https://pytorch.org/)
 [![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)](https://jupyter.org/)
-[![Focus](https://img.shields.io/badge/Focus-Quant%20Research%20%2B%20AI-8B5CF6?style=flat-square)](#-what-im-building)
 
-**[💻 Machine Learning](https://github.com/FinDii/machine-learning-projects)** &nbsp;·&nbsp; **[🧠 Deep Learning](https://github.com/FinDii/deep-learning-projects)** &nbsp;·&nbsp; **[📈 Finance Research](#-finance-research--work-in-progress)**
+**[📈 Quantitative Research](#-featured-quantitative-research)** &nbsp;·&nbsp;
+**[📊 Machine Learning](https://github.com/FinDii/machine-learning-projects)** &nbsp;·&nbsp;
+**[🧠 Deep Learning](https://github.com/FinDii/deep-learning-projects)** &nbsp;·&nbsp;
+**[🔗 LinkedIn](https://www.linkedin.com/in/di-adina-fu/)**
 
 </div>
 
@@ -21,13 +29,84 @@
 
 ## A little about me
 
-I'm a finance-minded builder who enjoys turning **market questions into testable hypotheses**, and **data into useful decisions**.
+I'm a finance-trained quantitative researcher with approximately four years of professional experience in securities research and quantitative asset management, currently pursuing a Master of Financial Engineering at UCLA Anderson.
 
-My foundation is in finance and investment analysis; I'm building on it with statistical learning, deep learning, and reproducible Python research. I'm especially curious about where **financial intuition and AI can make each other better** — not just where a more complicated model can be used.
+My research interests lie at the intersection of **systematic investing, statistical learning, financial modeling, and scalable research infrastructure**.
 
-> 💡 **My approach:** Start with a meaningful question → build a careful empirical test → challenge the result → communicate what matters.
+I enjoy turning market questions into testable hypotheses, building reproducible empirical frameworks, and translating quantitative findings into meaningful investment insights.
 
-## What I'm building
+>  **My approach:** Start with a meaningful financial question → build a careful empirical test → challenge the result → communicate what matters.
+
+---
+
+## Featured Quantitative Research
+
+### ☁️ [Cloud-Based Equity Research Pipeline](https://github.com/FinDii/Equity-Quantitative-Research)
+
+**Snowflake · SQL · Python · Financial Data Engineering**
+
+A cloud-based research pipeline for Chinese A-share equities, connecting financial data ingestion, quality monitoring, quantitative factor engineering, and Python-based research access.
+
+<div align="center">
+
+| Market Observations | Equity Universe | Factor Observations |
+|:---:|:---:|:---:|
+| **1.27M+** | **5,610** | **178K+** |
+
+</div>
+
+**Key capabilities**
+
+- Layered RAW–CLEAN–RESEARCH database architecture
+- Parquet ingestion and financial data validation
+- SQL CTEs, custom views, joins, and window functions
+- Momentum, volatility, and volume factor engineering
+- Cross-sectional winsorization, Z-score normalization, and quintile ranking
+- Parameterized stored procedures and persistent data-quality audit logs
+- Snowflake Python Connector and pandas integration
+
+```mermaid
+flowchart LR
+    A[Parquet Data] --> B[Snowflake RAW]
+    B --> C[CLEAN Views]
+    C --> D[Factor Engineering]
+    D --> E[Python Research]
+    B --> F[Quality Audits]
+```
+
+**Status:** Core SQL and Python integration validated; adjustment-factor validation and expanded modeling workflows are under development.
+
+---
+
+### 📊 Systematic Equity Signal Research
+
+**Python · PTrade · CNN · Ridge Regression · Empirical Finance**
+
+An independent research project investigating whether historical price-volume patterns contain predictive information about future equity returns.
+
+- Developed a research pipeline covering **6.2M+ Chinese equity observations**.
+- Explored price-volume representations and CNN-based predictive models.
+- Evaluated signals against Ridge regression benchmarks using chronological out-of-sample testing.
+- Conducted exploratory portfolio backtesting with transaction costs.
+
+**Research focus:** Predictive ranking power, signal robustness, model validation, and investment implementation.
+
+<sub>Public research documentation is under development.</sub>
+
+---
+
+## Ongoing Investment Research
+
+| Research thread | Research question | Methods |
+|:--|:--|:--|
+| **Sovereign Credit Risk** | Can fiscal fundamentals and debt dynamics explain market-implied sovereign credit risk? | Panel econometrics · Sovereign CDS · Macro-financial analysis |
+| **U.S. Utilities & Equity Valuation** | How do regulated rate bases, capital expenditure, financing, and interest rates shape equity value? | Financial modeling · Scenario analysis · EPS decomposition · Sensitivity testing |
+
+<sub>These projects are ongoing. Public documentation will be linked as it becomes ready.</sub>
+
+---
+
+## Machine Learning & AI
 
 <table>
 <tr>
@@ -39,11 +118,12 @@ My foundation is in finance and investment analysis; I'm building on it with sta
 
 Regression · Classification · Clustering
 
-- **Mobile game churn prediction** — feature engineering, model comparison & evaluation
-- **Decision tree from scratch** — information gain, splitting rules & classification
-- Text classification and paper clustering experiments
+- Mobile game churn prediction
+- Decision tree implementation from scratch
+- Text classification
+- Research paper clustering
 
-**Core skills:** statistical modeling, validation, explainability
+**Core skills:** Statistical modeling, feature engineering, validation, and interpretability.
 
 </td>
 <td width="50%" valign="top">
@@ -54,48 +134,54 @@ Regression · Classification · Clustering
 
 PyTorch · Computer Vision · Google Colab
 
-- **Brain MRI segmentation** — U-Net experiments
-- **Traffic object detection** — YOLO / RT-DETR
-- **Image captioning & super-resolution** — vision-language and image reconstruction
+- Brain MRI segmentation with U-Net
+- Traffic object detection with YOLO / RT-DETR
+- Image captioning
+- Image super-resolution
 
-**Core skills:** training pipelines, modular Python, visual evaluation
+**Core skills:** Neural network architectures, training pipelines, and model evaluation.
 
 </td>
 </tr>
 </table>
 
-## 📈 Finance research · work in progress
+---
 
-*This is the direction I'm growing toward: finance-first research with increasingly strong quantitative and ML tools.*
+## My toolkit
 
-| Research thread | Question I'm investigating | Methods / lenses |
-|:--|:--|:--|
-| **Sovereign Risk** | Can debt and fiscal indicators add predictive information about sovereign credit spreads? | Panel regressions · out-of-sample testing · macro data |
-| **U.S. Utilities** | How do rates, regulation, capital spending, and financing shape investment risk and return? | Return attribution · rate sensitivity · fundamental analysis |
-
-<sub>These are ongoing research projects; public write-ups and code will be linked as they become ready.</sub>
-
-## 🧰 My toolkit
-
-| | What I use |
+| Domain | Tools & Methods |
 |:--|:--|
-| **Code & data** | Python · SQL · R · MATLAB · pandas · NumPy |
-| **Statistics & ML** | scikit-learn · statsmodels · regression · cross-validation · feature engineering |
-| **Deep learning** | PyTorch · computer vision · Colab GPU workflows |
-| **Finance** | Portfolio analysis · factor models · yield curves · risk modeling |
-| **Workflow** | Jupyter · Git/GitHub · Excel/VBA · data visualization |
+| **Programming** | Python · SQL · R · MATLAB |
+| **Data Engineering** | Snowflake · Parquet · pandas · NumPy · SQL Views · Stored Procedures |
+| **Statistics & ML** | scikit-learn · statsmodels · Regression · Cross-validation · Feature Engineering |
+| **Deep Learning** | PyTorch · CNN · Computer Vision · Colab GPU Workflows |
+| **Quantitative Finance** | Factor Research · Portfolio Analytics · Risk Modeling · Backtesting |
+| **Financial Research** | Equity Valuation · Fixed Income · Macro & Credit Research |
+| **Financial Data** | Bloomberg · Wind |
+| **Research Workflow** | Jupyter · Git/GitHub · Excel/VBA · Data Visualization |
 
-## 🎯 Currently exploring
+---
 
-**Quantitative investment research** · **Portfolio & risk analytics** · **ML for financial data**
+## Research interests & current focus
 
-I'm interested in building the bridge from **financial reasoning** to **robust models** to **actionable insights** — one experiment at a time. 🌱
+**Quantitative Equity Research** · **Systematic Investing** · **Portfolio & Risk Analytics** · **Macro & Cross-Asset Research**
+
+Currently expanding my research infrastructure toward:
+
+- Scalable data processing with Databricks and PySpark
+- Rigorous chronological cross-validation and model comparison
+- Integrated cloud-to-model research workflows
+- Out-of-sample portfolio evaluation and research dashboards
+
+I'm interested in building the bridge from **financial reasoning** to **robust models** to **actionable investment insights** — one experiment at a time. 
 
 ---
 
 <div align="center">
 
 *Curious about markets. Serious about methods. Still learning, always building.* 💜
+
+🩰 Outside finance and code, I'm a ballet dancer with 19 years of training.
 
 <sub>Merci à vous & bonne journée! ✨</sub>
 
