@@ -21,7 +21,6 @@
 **[📈 Quantitative Research](#-featured-quantitative-research)** &nbsp;·&nbsp;
 **[📊 Machine Learning](https://github.com/FinDii/machine-learning-projects)** &nbsp;·&nbsp;
 **[🧠 Deep Learning](https://github.com/FinDii/deep-learning-projects)** &nbsp;·&nbsp;
-**[🔗 LinkedIn](https://www.linkedin.com/in/di-adina-fu/)**
 
 </div>
 
